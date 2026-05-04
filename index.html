@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>訊息回覆系統</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel auth-panel" id="loginView" aria-labelledby="loginTitle">
+        <div class="brand-block">
+          <p class="eyebrow">Gmail Reply</p>
+          <h1 id="loginTitle">登入訊息回覆系統</h1>
+          <p class="lead">請輸入已登錄在 Google Sheet 的使用者 Email。</p>
+        </div>
+
+        <form class="form-stack" id="loginForm">
+          <label class="field">
+            <span>使用者 Email</span>
+            <input
+              id="userInput"
+              name="user"
+              type="email"
+              autocomplete="email"
+              placeholder="name@example.com"
+              required
+            >
+          </label>
+          <button class="primary-button" id="loginButton" type="submit">
+            <span>登入</span>
+          </button>
+        </form>
+
+        <p class="status-text" id="loginStatus" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel message-panel is-hidden" id="messageView" aria-labelledby="messageTitle">
+        <div class="top-bar">
+          <div>
+            <p class="eyebrow">Message</p>
+            <h1 id="messageTitle">傳送訊息</h1>
+          </div>
+          <button class="ghost-button" id="logoutButton" type="button">登出</button>
+        </div>
+
+        <div class="signed-in-box">
+          <span>目前登入</span>
+          <strong id="signedInUser"></strong>
+        </div>
+
+        <form class="form-stack" id="messageForm">
+          <label class="field">
+            <span>訊息內容</span>
+            <textarea
+              id="messageInput"
+              name="message"
+              rows="8"
+              placeholder="請輸入要送出的訊息..."
+              required
+            ></textarea>
+          </label>
+          <button class="primary-button" id="sendButton" type="submit">
+            <span>送出訊息</span>
+          </button>
+        </form>
+
+        <p class="status-text" id="messageStatus" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
