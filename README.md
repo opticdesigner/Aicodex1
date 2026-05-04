@@ -47,3 +47,13 @@ https://script.google.com/macros/s/ssssssssssssssss/exec
 ## 使用方式
 
 直接用瀏覽器開啟 `index.html`，輸入 Sheet1 `user` 欄位內存在的 Email，即可進入訊息畫面。
+
+## GitHub Pages
+
+此專案已準備使用 GitHub Pages 發布，網站網址：
+
+```text
+https://opticdesigner.github.io/Aicodex1/
+```
+
+發布來源使用 `gh-pages` 分支根目錄。
